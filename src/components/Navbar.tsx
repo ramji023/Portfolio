@@ -152,7 +152,7 @@ export default function Navbar() {
           );
         })}
         <a
-          href="https://drive.google.com/file/d/1aLh_Si0_A0CBD5AqNrAJaZOPmxgSZOLC/view?usp=sharing"
+          href="https://drive.google.com/file/d/1mb8tLMUnDUmJqGiaiFbTz9ayyvstcutq/view?usp=drive_link"
           target="_blank"
           rel="noreferrer"
           className="text-[var(--text-secondary)] hover:text-[var(--text-primary)] inline-flex items-center gap-0.5 transition-colors py-1"
