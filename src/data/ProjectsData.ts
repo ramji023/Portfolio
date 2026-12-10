@@ -42,7 +42,7 @@ export const projectsList: ProjectItem[] = [
       "Fully responsive touch controls tailored for mobile and desktop screens"
     ],
     githubUrl: "https://github.com/ramji023/Ludo",
-    liveUrl: "https://ludo-livid-beta.vercel.app/",
+    liveUrl: "https://ludo-bice-gamma.vercel.app/",
     metrics: "4-player live sync < 45ms latency"
   },
   {

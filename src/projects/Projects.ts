@@ -36,7 +36,7 @@ export const projects: Project[] = [
       `Create or join game rooms with shareable game IDs`,
     ],
     githubLink: "https://github.com/ramji023/Ludo",
-    liveLink: "https://ludo-livid-beta.vercel.app/",
+    liveLink: "https://ludo-bice-gamma.vercel.app/",
     status: "Completed",
     date: "January 2026 – Now",
   },
